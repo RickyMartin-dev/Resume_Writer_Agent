@@ -205,3 +205,13 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+tailored_resumes/
+tailored_resumes
+
+chat_histories/
+chat_histories
+
+.DS_Store
+.DS_Store/

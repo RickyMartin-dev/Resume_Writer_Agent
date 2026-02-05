@@ -1,0 +1,62 @@
+Company Description
+Etsy is the global marketplace for unique and creative goods. We build, power, and evolve the tools and technologies that connect millions of entrepreneurs with millions of buyers around the world. As an Etsy Inc. employee, whether a team member of Etsy or Depop, you will tackle unique, meaningful, and large-scale problems alongside passionate coworkers, all the while making a rewarding impact and Keeping Commerce Human.
+
+Salary Range:
+
+$153,000.00 - $199,000.00
+What’s the role?
+
+We’re looking for a Machine Learning Software Engineer to join Etsy’s Feature & Embeddings Infrastructure team. In this role, you’ll help build and operate scalable, reliable systems for creating, storing, and serving ML features and embeddings that power discovery, ranking, and personalization across Etsy. You’ll collaborate closely with ML practitioners and platform engineers to improve developer experience, system performance, and model impact. This is a great opportunity to grow your ML infrastructure skills while contributing to high-impact, company-wide capabilities.
+
+This is a full-time position reporting to the Engineer Manager, Feature and Embeddings Infra team. In addition to salary, you will also be eligible for an equity package, an annual performance bonus, and our competitive benefits that support you and your family as part of your total rewards package at Etsy.
+
+For this role, we are considering candidates based in the United States. Candidates living within commutable distance of Etsy’s Brooklyn Office Hub or in the San Francisco Bay Area may be the first to be considered. For candidates within commutable distance of Etsy’s Brooklyn Office Hub, Etsy requires in-office attendance once or twice per week depending on your proximity to the office. Etsy offers different work modes to meet the variety of needs and preferences of our team. Learn more details about our work modes and workplace safety policies here.
+
+What’s this team like at Etsy?
+
+The team is part of the Machine Learning Enablement (MLE) organization, which builds the tools and platforms that power machine learning systems company-wide.
+
+We’re a mid-sized, geographically distributed team made up primarily of senior and staff engineers, creating strong opportunities for mentorship, learning, and career growth.
+
+We design and maintain infrastructure for feature creation, storage, retrieval, and embedding workflows that power personalized search, recommendations, and other ML-driven experiences at Etsy.
+
+Our systems support millions of buyers and sellers, giving early-career engineers the opportunity to work on high-impact, production ML infrastructure.
+
+What does the day-to-day look like?
+
+Write high-quality Scala and Python code while participating in code reviews and pair programming to learn best practices and improve system reliability.
+
+Collaborate with senior engineers to build and maintain production services and data pipelines for feature creation, storage, and embedding workflows.
+
+Work cross-functionally with applied scientists to understand how teams develop and use ML models, and help translate those needs into clear technical requirements.
+
+Proactively share progress, surface risks, and ask for help when needed to ensure timely delivery of assigned work.
+
+Participate in technical design discussions and gradually take ownership of well-scoped components or projects with mentorship and guidance.
+
+Learn and apply the skills, behaviors, and knowledge needed to be an effective, collaborative engineer, including operational excellence, testing, and on-call support.
+
+Of course, this is just a sample of the kinds of work this role will require! You should assume that your role will encompass other tasks, too, and that your job duties and responsibilities may change from time to time at Etsy's discretion, or otherwise applicable with local law.
+
+Qualities that will help you thrive in this role are:
+
+Strong foundational programming skills and a desire to write clear, maintainable code in languages such as Scala and Python.
+
+Experience with machine learning systems and infrastructure, with interest in learning how large-scale ML platforms are built and operated.
+
+A collaborative mindset, with the ability to work effectively with engineers, applied scientists, and partner teams.
+
+Willingness to ask questions, seek feedback, and learn from code reviews, pair programming, and mentorship.
+
+Clear and proactive communication habits, including sharing progress, raising concerns early, and asking for help when needed.
+
+Comfort working on well-scoped problems while gradually building ownership and technical confidence.
+
+Additional Information
+ 
+
+What's Next
+If you're interested in joining the team at Etsy, please share your resume with us and feel free to include a cover letter if you'd like. As we hope you've seen already, Etsy is a place that values individuality and variety. We don't want you to be like everyone else -- we want you to be like you! So tell us what you're all about.
+ 
+Our Promise
+At Etsy, we believe that a diverse, equitable and inclusive workplace furthers relevance, resilience, and longevity. We encourage people from all backgrounds, ages, abilities, and experiences to apply. Etsy is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or veteran status, or any other characteristic protected by applicable law. If, due to a disability, you need an accommodation during any part of the application or interview process, please let your recruiter know. While Etsy supports visa sponsorship, sponsorship opportunities may be limited to certain roles and skills.

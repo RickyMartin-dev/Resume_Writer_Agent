@@ -1,0 +1,21 @@
+# Core LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Model Providers
+langchain-anthropic>=0.2.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+
+# PDF Support
+PyPDF2>=3.0.0
+
+# Jupyter Notebook Support (optional, for notebook usage)
+jupyter>=1.0.0
+ipython>=8.0.0
+matplotlib>=3.5.0
+pandas>=1.5.0
+
+# Additional dependencies
+python-dotenv>=1.0.0
