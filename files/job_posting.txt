@@ -1,62 +1,37 @@
-Company Description
-Etsy is the global marketplace for unique and creative goods. We build, power, and evolve the tools and technologies that connect millions of entrepreneurs with millions of buyers around the world. As an Etsy Inc. employee, whether a team member of Etsy or Depop, you will tackle unique, meaningful, and large-scale problems alongside passionate coworkers, all the while making a rewarding impact and Keeping Commerce Human.
+Snapshot
+Google DeepMind is dedicated to driving fundamental research breakthroughs across key areas of Artificial Intelligence. As a Research Scientist, you will contribute to discovery by exploring novel algorithms, developing new theories, and pushing the frontiers of AI. We foster a highly collaborative, supportive, and dedicated environment where ambitious scientific exploration thrives.
 
-Salary Range:
+About Us
+Artificial Intelligence could be one of humanity’s most useful inventions. At Google DeepMind, we’re a team of scientists, engineers, machine learning experts and more, working together to advance the state of the art in artificial intelligence. We use our technologies for widespread public benefit and scientific discovery, and collaborate with others on critical challenges, ensuring safety and ethics are the highest priority.
 
-$153,000.00 - $199,000.00
-What’s the role?
+The Role
+Our team works on developing state-of-the-art methods for Gemini, with a particular focus on multilinguality, cross lingual transfer and speech/machine translation. 
 
-We’re looking for a Machine Learning Software Engineer to join Etsy’s Feature & Embeddings Infrastructure team. In this role, you’ll help build and operate scalable, reliable systems for creating, storing, and serving ML features and embeddings that power discovery, ranking, and personalization across Etsy. You’ll collaborate closely with ML practitioners and platform engineers to improve developer experience, system performance, and model impact. This is a great opportunity to grow your ML infrastructure skills while contributing to high-impact, company-wide capabilities.
+At Google DeepMind, we've built a unique culture and work environment where long-term ambitious research can flourish. We have already made a number of high-profile breakthroughs towards building artificial general intelligence, and we have all the ingredients in place to make further significant progress over the coming year!
 
-This is a full-time position reporting to the Engineer Manager, Feature and Embeddings Infra team. In addition to salary, you will also be eligible for an equity package, an annual performance bonus, and our competitive benefits that support you and your family as part of your total rewards package at Etsy.
+Research Scientists lead our efforts in developing novel tools, infrastructure, and algorithms towards the end goal of solving and building Artificial General Intelligence. Having pioneered research in the world's leading academic and industrial labs, PhDs, post-docs, or professorships, Research Scientists join Google DeepMind to work collaboratively within and across Research fields. They are expected to work with teams on large scale AI, and develop solutions to fundamental questions in machine learning and AI.
 
-For this role, we are considering candidates based in the United States. Candidates living within commutable distance of Etsy’s Brooklyn Office Hub or in the San Francisco Bay Area may be the first to be considered. For candidates within commutable distance of Etsy’s Brooklyn Office Hub, Etsy requires in-office attendance once or twice per week depending on your proximity to the office. Etsy offers different work modes to meet the variety of needs and preferences of our team. Learn more details about our work modes and workplace safety policies here.
+Drawing on expertise from a variety of disciplines including deep learning, natural language processing, language modeling, and advanced generative architectures, our Research Scientists are at the forefront of groundbreaking research.
 
-What’s this team like at Etsy?
+Key responsibilities:
+Design, rapidly implement, and rigorously evaluate cutting-edge deep learning algorithms and data curation for multilingual generative AI, with a particular emphasis on cross lingual transfer as well as text and speech translation.
+Report and present research findings and developments clearly and efficiently internally, verbally and in writing.
+Suggest and engage in team collaborations to meet ambitious research goals, while also driving significant individual contributions.
+Work in collaboration with our Ethics and Governance teams to ensure our advances in intelligence are developed ethically and provide broad benefits to humanity.
+About You
+In order to set you up for success as a Research Scientist at Google DeepMind,  we look for the following skills and experience:
 
-The team is part of the Machine Learning Enablement (MLE) organization, which builds the tools and platforms that power machine learning systems company-wide.
+PhD in Computer Science, Artificial Intelligence, Machine Learning, Natural Language Processing, or equivalent practical experience.
+Relevant experience in deep learning research and development, particularly in generative AI and related to multilinguality and mixture-of-experts.
+Experience in software development with one or more programming languages (e.g., Python) and deep learning frameworks (e.g., Jax, TensorFlow, PyTorch), with a track record of building high-quality research prototypes and systems.
+In addition, the following would be an advantage: 
 
-We’re a mid-sized, geographically distributed team made up primarily of senior and staff engineers, creating strong opportunities for mentorship, learning, and career growth.
+Strong interest in multilingual LLMs.
+Demonstrated experience in large-scale training of multilingual and multimodal generative models.
+A track record of research or engineering achievements, including publications in peer-reviewed conferences or journals.
+Experience with large-scale model training and distributed computing environments.
+Experience working effectively in a collaborative research environment (industry or academic lab).
+Experience initiating, leading, or significantly contributing to ambitious research projects.
+The US base salary range for this full-time position is between $141,000 - $244,000 + bonus + equity + benefits. Your recruiter can share more about the specific salary range for your targeted location during the hiring process.
 
-We design and maintain infrastructure for feature creation, storage, retrieval, and embedding workflows that power personalized search, recommendations, and other ML-driven experiences at Etsy.
-
-Our systems support millions of buyers and sellers, giving early-career engineers the opportunity to work on high-impact, production ML infrastructure.
-
-What does the day-to-day look like?
-
-Write high-quality Scala and Python code while participating in code reviews and pair programming to learn best practices and improve system reliability.
-
-Collaborate with senior engineers to build and maintain production services and data pipelines for feature creation, storage, and embedding workflows.
-
-Work cross-functionally with applied scientists to understand how teams develop and use ML models, and help translate those needs into clear technical requirements.
-
-Proactively share progress, surface risks, and ask for help when needed to ensure timely delivery of assigned work.
-
-Participate in technical design discussions and gradually take ownership of well-scoped components or projects with mentorship and guidance.
-
-Learn and apply the skills, behaviors, and knowledge needed to be an effective, collaborative engineer, including operational excellence, testing, and on-call support.
-
-Of course, this is just a sample of the kinds of work this role will require! You should assume that your role will encompass other tasks, too, and that your job duties and responsibilities may change from time to time at Etsy's discretion, or otherwise applicable with local law.
-
-Qualities that will help you thrive in this role are:
-
-Strong foundational programming skills and a desire to write clear, maintainable code in languages such as Scala and Python.
-
-Experience with machine learning systems and infrastructure, with interest in learning how large-scale ML platforms are built and operated.
-
-A collaborative mindset, with the ability to work effectively with engineers, applied scientists, and partner teams.
-
-Willingness to ask questions, seek feedback, and learn from code reviews, pair programming, and mentorship.
-
-Clear and proactive communication habits, including sharing progress, raising concerns early, and asking for help when needed.
-
-Comfort working on well-scoped problems while gradually building ownership and technical confidence.
-
-Additional Information
- 
-
-What's Next
-If you're interested in joining the team at Etsy, please share your resume with us and feel free to include a cover letter if you'd like. As we hope you've seen already, Etsy is a place that values individuality and variety. We don't want you to be like everyone else -- we want you to be like you! So tell us what you're all about.
- 
-Our Promise
-At Etsy, we believe that a diverse, equitable and inclusive workplace furthers relevance, resilience, and longevity. We encourage people from all backgrounds, ages, abilities, and experiences to apply. Etsy is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or veteran status, or any other characteristic protected by applicable law. If, due to a disability, you need an accommodation during any part of the application or interview process, please let your recruiter know. While Etsy supports visa sponsorship, sponsorship opportunities may be limited to certain roles and skills.
+At Google DeepMind, we value diversity of experience, knowledge, backgrounds and perspectives and harness these qualities to create extraordinary impact. We are committed to equal employment opportunity regardless of sex, race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual orientation, gender identity, pregnancy, or related condition (including breastfeeding) or any other basis as protected by applicable law. If you have a disability or additional need that requires accommodation, please do not hesitate to let us know.

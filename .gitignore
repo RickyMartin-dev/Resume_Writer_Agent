@@ -215,3 +215,6 @@ chat_histories
 
 .DS_Store
 .DS_Store/
+
+*.pdf 
+.pdf
